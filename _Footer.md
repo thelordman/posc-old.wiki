@@ -1,1 +1,1 @@
-Posc is the most breathtaking MMO RPG-style game you'll ever find.
+Posc is the most breathtaking and immersive MMO RPG-style game you'll ever find.
