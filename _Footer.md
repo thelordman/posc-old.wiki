@@ -1,1 +1,2 @@
 Posc is the most breathtaking and immersive MMO RPG-style game you'll ever find.
+If you want the best experience using Posc's newest and most complex features then consider donating (/buy in-game). This will allow you to have access to all of the exclusive yet fair features of Posc's custom artificial intelligence that uses machine learning to give you the best experience one could ask for.
